@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyBuddy Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">S</span> StudyBuddy</a>
+    <span class="tag">DEV CHALLENGE · 01</span>
+  </header>
+  <main class="shell">
+    <section class="intro" id="intro">
+      <p class="eyebrow">LEARN BY PRACTICING</p>
+      <h1>Ready for a coding quiz?</h1>
+      <p class="lead">Test your beginner programming knowledge with quick questions and instant explanations.</p>
+      <div class="details"><span>8 questions</span><span>Beginner level</span><span>Self-paced</span></div>
+      <button class="primary" id="start">Start quiz <span aria-hidden="true">→</span></button>
+    </section>
+    <section id="quiz" hidden aria-labelledby="question">
+      <div class="progress-label"><span id="step"></span><span id="score"></span></div>
+      <progress id="progress" value="0" max="8" aria-label="Quiz progress"></progress>
+      <p class="eyebrow" id="topic"></p>
+      <h2 id="question" tabindex="-1"></h2>
+      <div id="options" class="options"></div>
+      <p id="feedback" class="feedback" role="status"></p>
+      <button class="primary" id="next" disabled>Next question →</button>
+    </section>
+    <section id="result" hidden aria-labelledby="result-title">
+      <p class="eyebrow">QUIZ COMPLETE</p>
+      <h2 id="result-title" tabindex="-1">Your results</h2>
+      <p class="result-score" id="final-score"></p>
+      <p class="lead" id="summary"></p>
+      <button class="primary" id="restart">Try again ↻</button>
+      <h3>Answer review</h3>
+      <div id="review"></div>
+    </section>
+  </main>
+  <footer>StudyBuddy · Practice makes progress</footer>
+</body>
+</html>
